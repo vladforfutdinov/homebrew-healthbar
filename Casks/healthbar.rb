@@ -1,6 +1,6 @@
 cask "healthbar" do
-  version "0.3.8"
-  sha256 "ea626fa8338e809152d4017953b121ad2883e79158244021e41b00df8d9bdff3"
+  version "0.3.9"
+  sha256 "7008381d722f0da887b2cb3d156d9f71898e387f8bd632f759fb48e76b56370a"
 
   url "https://github.com/vladforfutdinov/health-bar/releases/download/v#{version}/HealthBar.dmg"
   name "HealthBar"
